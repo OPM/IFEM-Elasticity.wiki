@@ -18,3 +18,16 @@ To start using **IFEM-Elasticity** you will first need to clone and compile the 
   - Quasi-static analysis with prescribed load increments
   - Path-following analysis with arc-length method
   - Adaptive mesh refinement in each load increment
+
+***
+
+## Compiling IFEM-Elasticity
+- See [README.md](https://github.com/OPM/IFEM-Elasticity/blob/master/README.md)
+
+## Using IFEM-Elasticity
+- [General input file format](https://github.com/OPM/IFEM/wiki/General-input-format "wikilink")
+- [Elasticity-specific input](Elasticity-input "wikilink")
+- [Symbolic expression support](https://github.com/OPM/IFEM/wiki/Expression-functions "wikilink")
+
+## Author
+- [Knut Morten Okstad](https://github.com/kmokstad)
